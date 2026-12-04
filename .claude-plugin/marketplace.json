@@ -1,0 +1,14 @@
+{
+  "name": "groundwork",
+  "owner": {
+    "name": "cqdence"
+  },
+  "plugins": [
+    {
+      "name": "groundwork",
+      "source": "./plugin",
+      "description": "Project memory and one-command deploys for Claude Code."
+    }
+  ],
+  "description": "Project memory and one-command deploys for Claude Code."
+}

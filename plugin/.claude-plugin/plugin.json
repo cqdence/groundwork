@@ -1,0 +1,5 @@
+{
+  "name": "groundwork",
+  "version": "0.1.0",
+  "description": "Project memory and one-command deploys for Claude Code: every chat starts knowing where the project stands, and /groundwork:deploy runs a saved recipe, checks it worked and logs it."
+}
